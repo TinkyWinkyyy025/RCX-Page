@@ -1,7 +1,7 @@
 const playwright=require('playwright');
 const fs=require('node:fs');
 const base=process.env.RCX_QA_URL||'http://127.0.0.1:8123';
-const brands=JSON.parse(fs.readFileSync('brand-data.json','utf8'));
+const brands=JSON.parse(fs.readFileSync('src/data/brand-data.json','utf8'));
 const routes=['/','/about-us/','/portfolio/','/join-us/','/contact-us/','/news/',...Object.keys(brands).map(s=>`/portfolio/${s}/`)];
 const widths=(process.env.RCX_QA_WIDTHS||'320,360,390,430,600,640,768,900,901,1024,1280,1440,1920,2560').split(',').map(Number);
 const engine=process.env.RCX_QA_ENGINE||'chromium';

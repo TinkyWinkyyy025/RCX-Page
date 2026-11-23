@@ -3,7 +3,7 @@ const fs = require('node:fs');
 const assert = require('node:assert/strict');
 const base = process.env.RCX_QA_URL || 'http://127.0.0.1:8123';
 const engine = process.env.RCX_QA_ENGINE || 'chromium';
-const brands = JSON.parse(fs.readFileSync('brand-data.json','utf8'));
+const brands = JSON.parse(fs.readFileSync('src/data/brand-data.json','utf8'));
 const routes=['/','/about-us/','/portfolio/','/join-us/','/contact-us/','/news/',...Object.keys(brands).map(s=>`/portfolio/${s}/`)];
 const launch=()=>pw[engine].launch(engine==='chromium'?{channel:'chrome'}:{});
 (async()=>{

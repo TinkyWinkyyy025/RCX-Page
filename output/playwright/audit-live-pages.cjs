@@ -1,6 +1,6 @@
 const {chromium}=require('playwright'),fs=require('node:fs');
 const base='https://rcx-website.vercel.app';
-const brands=JSON.parse(fs.readFileSync('brand-data.json','utf8'));
+const brands=JSON.parse(fs.readFileSync('src/data/brand-data.json','utf8'));
 const paths=['/','/about-us/','/portfolio/','/join-us/','/contact-us/','/news/',...Object.keys(brands).map(s=>`/portfolio/${s}/`)];
 (async()=>{const browser=await chromium.launch({channel:'chrome'}),c=await browser.newContext({reducedMotion:'reduce'});await c.route('**/*',r=>new URL(r.request().url()).origin===base?r.continue():r.abort());const pages=[],errors=[],httpErrors=[];const p=await c.newPage();p.on('pageerror',e=>errors.push({url:p.url(),message:e.message}));p.on('response',r=>{if(r.url().startsWith(base)&&r.status()>=400)httpErrors.push({url:r.url(),status:r.status()})});
 for(const path of paths){const response=await p.goto(base+path,{waitUntil:'load'});await p.evaluate(()=>document.fonts.ready);

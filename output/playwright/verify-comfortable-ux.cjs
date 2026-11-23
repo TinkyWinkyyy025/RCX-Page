@@ -13,7 +13,7 @@ for(const [width,height]of[[320,568],[375,812],[844,390],[1280,900]]){
  const menu=p.locator('.menu-toggle');if(await menu.isVisible()) {await p.evaluate(()=>scrollTo({top:0,behavior:'instant'}));await menu.click();assert.equal(await menu.getAttribute('aria-expanded'),'true');await p.keyboard.press('Escape');assert.equal(await menu.getAttribute('aria-expanded'),'false');}
 }
 // Validate gallery loading without replacing the current photo with a blank frame.
-const data=JSON.parse(fs.readFileSync('brand-data.json','utf8'))['fangkong'];let release;const hold=new Promise(r=>release=r);let held=false;
+const data=JSON.parse(fs.readFileSync('src/data/brand-data.json','utf8'))['fangkong'];let release;const hold=new Promise(r=>release=r);let held=false;
 await p.route('**'+data.gallery[1],async r=>{held=true;await hold;await r.continue()});
 await p.setViewportSize({width:375,height:812});await p.goto(base+'/portfolio/fangkong/');await p.locator('[data-brand-photo]').first().click();await p.waitForFunction(()=>document.querySelector('[data-brand-enlarged]').getAttribute('aria-busy')==='false');
 const first=await p.locator('[data-brand-enlarged]').getAttribute('src');await p.locator('[data-brand-next]').click();await p.waitForFunction(()=>document.querySelector('[data-brand-enlarged]').getAttribute('aria-busy')==='true');assert.equal(await p.locator('[data-brand-enlarged]').getAttribute('src'),first);release();await p.waitForFunction(()=>document.querySelector('[data-brand-enlarged]').getAttribute('aria-busy')==='false');assert.ok(held);assert.ok((await p.locator('[data-brand-counter]').textContent()).startsWith('2 /'));

@@ -5,12 +5,15 @@ from urllib.parse import unquote, urlparse
 import html
 import json
 import re
+import shutil
 from datetime import date
 from string import Template
-from forms import contact_form, careers_form
-from brand_pages import render_brand
+from src.components.forms import enquiry_section
+from src.components.brand_pages import render_brand
 
 ROOT = Path(__file__).resolve().parent
+SOURCE = ROOT / "src"
+SITE = ROOT / "dist"
 STAGING = "https://rcxgroup.wpcomstaging.com"
 LOGO = "/images/logos/RCX fit.webp"
 FOOTER_LOGO = "/images/logos/OTHERS-25-037_RCX Rebrand-OL-Logo 2_Horizontal-White.webp"
@@ -104,7 +107,7 @@ def localize(source: str) -> str:
 
 
 def split_export(filename: str):
-    source = localize((ROOT / filename).read_text())
+    source = localize((SOURCE / "pages" / filename).read_text())
     split = source.find("</style>")
     if split == -1:
         raise ValueError(f"No style block in {filename}")
@@ -117,7 +120,7 @@ def split_export(filename: str):
 
 
 def render_footer() -> str:
-    data = json.loads((ROOT / "footer-data.json").read_text())
+    data = json.loads((SOURCE / "data" / "footer-data.json").read_text())
 
     def links(items):
         result = []
@@ -143,7 +146,7 @@ def render_footer() -> str:
         contacts.append(f'<div class="rcx-footer__contact"><dt>{html.escape(contact["label"])}</dt><dd>{value}</dd></div>')
     socials = '<nav class="rcx-footer__socials" aria-label="Social media">' + ''.join(links(data["socials"])) + '</nav>' if data["socials"] else ''
     legal = '<nav class="rcx-footer__legal" aria-label="Legal">' + ''.join(links(data["legal"])) + '</nav>' if data["legal"] else ''
-    return Template((ROOT / "h-footer.html").read_text()).substitute(
+    return Template((SOURCE / "components" / "h-footer.html").read_text()).substitute(
         logo=html.escape(data["logo"], quote=True), navigation=navigation,
         contacts=''.join(contacts), socials=socials, legal=legal,
         year=date.today().year, company=html.escape(data["company"]),
@@ -184,14 +187,14 @@ def document(title: str, content: str, active: str, head: str = "", route: str =
     return ('<!doctype html><html lang="en"><head><meta charset="utf-8">'
             '<meta name="viewport" content="width=device-width, initial-scale=1">'
             '<style>@view-transition{navigation:auto}@media(prefers-reduced-motion:reduce),print{@view-transition{navigation:none}}</style>'
-            f'<title>{html.escape(title)}</title><link rel="preload" href="/fonts/Gotham%20Medium%20Regular.woff2" as="font" type="font/woff2" crossorigin><noscript><style>.portfolio-toggle{{display:none!important}}</style></noscript>{head}'
+            f'<title>{html.escape(title)}</title><link rel="icon" type="image/png" href="/favicon.png?v=2"><link rel="preload" href="/fonts/Gotham%20Medium%20Regular.woff2" as="font" type="font/woff2" crossorigin><noscript><style>.portfolio-toggle{{display:none!important}}</style></noscript>{head}'
             f'<link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/footer.css">{form_styles}<link rel="stylesheet" href="/motion.css"></head><body>'
             f'{header(active, route)}<main id="main" class="site-main">{content}</main>'
             f'{footer_html}<script src="/site.js" defer></script><script src="/motion.js" defer></script></body></html>')
 
 
 def write_route(route: str, content: str):
-    path = ROOT / route / "index.html" if route else ROOT / "index.html"
+    path = SITE / route / "index.html" if route else SITE / "index.html"
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(content)
     print(path.relative_to(ROOT))
@@ -204,6 +207,7 @@ for route, export, title, active in [
     ("join-us", "h-join-us.html", "Join Us | RCX Group", "join"),
     ("contact-us", "h-contact-us.html", "Contact Us | RCX Group", "contact"),
     ("news", "h-news.html", "News & Updates | RCX Group", "news"),
+    ("rcxcard", "h-rcxcard.html", "RCX Privileges | Shareholder Privilege Card", ""),
 ]:
     head, body = split_export(export)
     if route == "portfolio":
@@ -214,11 +218,11 @@ for route, export, title, active in [
                 raise ValueError(f"Portfolio logo missing or ambiguous: {slug}")
             body = body.replace(f'src="{old}"', f'src="{new}"')
     if route == "contact-us":
-        body, count = re.subn(r'<form class="contact-form".*?</form>', lambda _: contact_form(), body, flags=re.S)
+        body, count = re.subn(r'<!-- RCX_ENQUIRY_SECTION -->', lambda _: enquiry_section("contact"), body)
         if count != 1:
             raise ValueError("Contact form template missing or ambiguous")
     if route == "join-us":
-        body += careers_form()
+        body += enquiry_section("careers", "Job Enquiry")
         body = body.replace('<div class="job-card-header" onclick="toggleJob(this)">',
                             '<button class="job-card-header" type="button" onclick="toggleJob(this)" aria-expanded="false">')
         body = body.replace('</svg>\n            </div>\n            <div class="job-card-body">', '</svg>\n            </button>\n            <div class="job-card-body">')
@@ -235,7 +239,7 @@ for route, export, title, active in [
     write_route(route, document(title, body, active, head, route))
 
 
-brand_data = json.loads((ROOT / "brand-data.json").read_text())
+brand_data = json.loads((SOURCE / "data" / "brand-data.json").read_text())
 for slug, name, _ in BRANDS:
     brand = brand_data[slug]
     for asset_path in [brand["hero"], brand["logo"], *brand["gallery"]]:
@@ -245,3 +249,13 @@ for slug, name, _ in BRANDS:
     head = ('<link rel="stylesheet" href="/brands.css"><script src="/brands.js" defer></script>'
             f'<meta name="description" content="{html.escape(brand["story"][0][:155], quote=True)}">')
     write_route(f"portfolio/{slug}", document(f"{name} | RCX Portfolio", content, "portfolio", head, f"portfolio/{slug}"))
+
+# The output directory is a standalone website: keep public URLs identical by
+# copying the source assets to the same paths relative to its document root.
+for name in ("site.css", "footer.css", "forms.css", "brands.css", "brands.js",
+             "site.js", "motion.css", "motion.js", "favicon.ico", "favicon.png", "robots.txt", "sitemap.xml"):
+    shutil.copy2(ROOT / name, SITE / name)
+shutil.copytree(ROOT / "images", SITE / "images", dirs_exist_ok=True,
+                ignore=shutil.ignore_patterns(".DS_Store"))
+(SITE / "fonts").mkdir(exist_ok=True)
+shutil.copy2(ROOT / "fonts" / "Gotham Medium Regular.woff2", SITE / "fonts" / "Gotham Medium Regular.woff2")

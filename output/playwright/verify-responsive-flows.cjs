@@ -1,7 +1,7 @@
 const pw=require('playwright'),assert=require('node:assert/strict'),fs=require('node:fs');
 const base=process.env.RCX_QA_URL||'http://127.0.0.1:8123';
 const engine=process.env.RCX_QA_ENGINE||'chromium';
-const brands=JSON.parse(fs.readFileSync('brand-data.json','utf8'));
+const brands=JSON.parse(fs.readFileSync('src/data/brand-data.json','utf8'));
 (async()=>{const b=await pw[engine].launch(engine==='chromium'?{channel:'chrome'}:{});const c=await b.newContext({reducedMotion:'reduce',hasTouch:true});await c.route('**/*',r=>new URL(r.request().url()).origin===new URL(base).origin?r.continue():r.abort());const p=await c.newPage(),errors=[];p.on('pageerror',e=>errors.push(e.message));let checks=0;
 for(const [width,height] of [[320,568],[390,844],[768,1024],[844,390],[900,600],[901,600],[1440,900]]){
  await p.setViewportSize({width,height});await p.goto(base+'/join-us/');await p.evaluate(()=>document.fonts.ready);

@@ -1,27 +1,39 @@
 # Dev Progress Summary
 
-RCX Group is a static site with 20 routes, live at `https://rcx-website.vercel.app/`. Build with `python3 build_site.py`; serve with `python3 -m http.server 8000`. The 14 brand profiles share `brand-data.json`, `brand_pages.py`, `brands.css`, and `brands.js`. Main-page heroes use 80px desktop/45px mobile headings and 16px paragraphs, with fluid tablet sizes. Brand heroes omit location lines beneath the name; Find us retains locations. Brand descriptions use a uniform 1rem text style. Stories/awards display fully; socials sit below story headings; secondary navigation and Keep exploring are removed; Find us is purple. Responsive layouts pass Chrome/WebKit at 320–2560px. Portfolio links directly to its overview, with a separate brand dropdown. Motion uses slower hero/section entrances, quick control feedback, and native page crossfades; reduced-motion remains static. Shared footer uses `h-footer.html`, `footer.css`, `footer-data.json`; group social/legal URLs remain pending. Shared forms use `forms.py`, `forms.css`, `site.js`; delivery remains untested and QA uses mocks. Publuu works. Only supplied Gotham Medium is valid. Deployment is direct from local files; GitHub main tracks the current site. Live image references use matching WebP assets with display settings preserved. Next: News/articles, Contact hero, careers file upload, and live form delivery verification.
+RCX Group is a static site with 21 routes (including the unlinked `/rcxcard/` page); its browser icon uses the RCX Fit logo. It is live at `https://rcx-website.vercel.app/`. Build with `python3 build_site.py`; serve with `python3 -m http.server 8000 --directory dist`. The 14 brand profiles share `src/data/brand-data.json`, `src/components/brand_pages.py`, `brands.css`, and `brands.js`. Main-page heroes use responsive 80px desktop/45px mobile headings and 16px paragraphs. Brand hero locations appear in Find us. Brand descriptions use a uniform 1rem text style. Stories and awards are expanded; socials sit below headings; Find us is purple. Responsive layouts pass Chrome/WebKit at 320–2560px. Portfolio links directly to its overview, with a separate brand dropdown. Motion uses slower hero/section entrances, quick control feedback, and native page crossfades; reduced-motion remains static. Shared footer uses `src/components/h-footer.html`, `footer.css`, `src/data/footer-data.json`; group social/legal URLs remain pending. Shared enquiry forms use `src/components/forms.py`, `forms.css`, `site.js`; Web3Forms recipient and paid attachment entitlement remain unverified, and QA uses mocks. Publuu works. Only supplied Gotham Medium is valid. Deployment is direct from local files; GitHub main tracks the current site. Live image references use matching WebP assets with display settings preserved. Next: News/articles, Contact hero, careers file upload, and live form delivery verification.
 
 # Recent Work (last 3 dates)
 
+## 2026-11-23
+
+- Published the replacement Rama V hero image in `dpl_DZiLRbnjhZTsAbKKVubCtXXWfADy`. Live image bytes match the supplied file; mobile/desktop browser checks passed with centered cover positioning.
+
+- Added the supplied shareholder privileges page at `/rcxcard/`, omitted from navigation; added Japan filter and local card image. Published `dpl_FxYGyfK6MGeWuTsPge7Z1SfKRXFF`; live Playwright checks passed at four widths, including filters and language controls. Route is not access-controlled.
+
+- Renamed Beer Factory Penang to Raja Uda and added Summerton with supplied Google Maps and Waze links. Published `dpl_89ZNpwdCgKL7zSLsSqjoEf9gdyNp`; live mobile/desktop location checks passed.
+
+- Published 13 updated brand headings and the seven-photo Beer Factory gallery in `dpl_2X8JqmFXH9JNmgQEhhq9NBa7qt1Y`. Mobile/desktop gallery and heading checks passed; 13 live pages and seven photos matched the tested build.
+
+- Published the updated eight-photo Rama V gallery, with the new image first and existing profile hero preserved, in `dpl_FKzT7BSEf1DuBCABcJyKBZRAPNqG`. Live page and images matched the tested build; gallery navigation passed mobile and desktop checks.
+
+- Published the refreshed 12-photo Common Space gallery and TAP TAP story in `dpl_ETGSbqZjFa9sXJ3TNDHyweDzGi98`. All gallery photos and navigation passed local/live mobile and desktop checks; both live pages and all 12 photos matched the tested build. Removed stale gallery entries 13 and 14.
+
+- Published the replaced Common Space profile hero WebP with existing centered cover settings. Verified the staged and live image bytes and mobile/desktop browser rendering; promoted `dpl_3c3J4NM9ytkmNK6R42n47UaXunnZ`.
+
+## 2026-11-20
+
+- Transferred `rcx-website` to TinkyAndrew Team; project ID and `rcx-website.vercel.app` domain retained, and Home/Contact/Join returned HTTP 200. Updated local Vercel team link and deploy instructions. Verified the current CLI login can access the project in its new team.
+
+- Replaced Contact Us and Join Us forms with a shared enquiry section, dynamic subjects and conditional resume upload; removed footer fax. Mocked Chrome/WebKit checks passed. Published as `dpl_2VULuFWcwPykoxJ3mT2DCyC4j6Xe` at user request; live pages/assets match tested build. Existing Web3Forms key’s recipient and paid attachment entitlement are unverified; real routing/delivery still needs account confirmation.
+
+- Changed the Home Taste & ID section to deep purple (`#3E2A6E`), improved description contrast, and removed the Let’s Come Together section. Chrome and WebKit passed layout checks at four widths; the flipbook embed remains. Promoted deployment `dpl_GMW2fu6qvJejpc4eNq2sBTrHL1Di` and verified the live Home page matches the tested build.
+
+- Updated About Us and Join Us hero copy as requested. Chrome and WebKit passed mobile/desktop checks; staged and promoted `dpl_A29EBanFVNaEA33ZTX72qmk9EHrD`, and both live pages matched the tested build.
+
 ## 2026-11-19
 
-- Prepared the deployed WebP version for synchronization to the RCX-Page GitHub repository.
+- Archived 330 unreferenced images (281 MiB) with a recovery manifest; built site and Vercel package shrank from about 342 to 60 MiB. All remaining public files matched the pre-cleanup package; 20-route image audit and 35 responsive/gallery checks each in Chrome and WebKit passed. Archived URLs are unavailable unless restored and redeployed.
 
-## 2026-11-18
+- Moved generated pages into a self-contained `dist/` site. The build copies public assets there; Vercel packaging rebuilds and uses `dist/`. Public files matched the former package byte for byte; 35 responsive/interaction checks passed in each of Chrome and WebKit.
 
-- Replaced local photo and logo references with matching WebP files, retained portfolio logo mapping and display styles, and rebuilt all 20 routes. Verified 167 original/WebP pairs load with matching dimensions. Staged and promoted `dpl_5JptVQCPDPwzYEmEaLa13e9U83dc`; all 20 live pages matched the tested build and 40 mobile/desktop layout checks passed.
 
-## 2026-11-16
-
-- Corrected Portfolio hero to bold Gotham (weight 900), preserving italic Georgia for “Purpose.” and existing sizes. Chrome/WebKit passed 14 local and four public checks; actual rendered fonts confirmed. Staged HTML matched; promoted `dpl_Bcq16ty6Nc5QvXGFFxbawFDGn3BJ`. Evidence: `output/playwright/portfolio-hero-font-live.json`.
-
-- Standardized the six main-page hero headings to 80px at 1024px+, 45px at 640px and below, and fluid tablet sizes; paragraphs use 16px throughout. Brand profiles are excluded. Chrome/WebKit passed 84 main-page and 56 unchanged-brand checks with no overflow/errors. Staged stylesheet matched; promoted `dpl_4ZXvVTWQaokaBfia671wbFqBf5xC`. All 24 public Chrome/WebKit checks passed. Evidence: `output/playwright/main-hero-type-live.json`.
-
-- Removed the region/location line beneath each of the 14 brand hero names through the shared template and deleted its styling. Region/venue details remain in Find us. Chrome/WebKit passed 56 mobile/desktop checks with no overflow. Staged HTML matched the tested build; promoted `dpl_7ndGBX1AtB8AtgeJpQTTKeGW1csE`. All 14 public pages passed with Find us preserved and no script errors. Evidence: `output/playwright/brand-hero-without-location-live.json`.
-
-- Standardized all 14 brand story descriptions at 1rem/16px with shared line height/colour; removed enlarged opening and mobile lead overrides. Headings, taglines, copy and paragraph breaks are preserved. Chrome/WebKit passed 84 checks at 320/768/1440px. Promoted `dpl_84YBQM7szRKGpd4EtLg36po9Yqfq` after staged CSS matched the tested file. All 28 public mobile/desktop checks passed without errors. Evidence: `output/playwright/brand-description-uniform-live.json`.
-
-- Made Portfolio a direct `/portfolio/` link with a separate accessible 44px dropdown arrow; removed All brands and retained 14 brand destinations. Added current-route states and reliable Escape/outside-click/link dismissal. Menus open immediately.
-- Diagnosed abrupt navigation as full HTML replacement without visual continuity, combined with short entrances. Added a 240ms native document crossfade with stable header and reduced-motion opt-out. Inline head opt-in fixes Chrome's cold-stylesheet race without intercepting links or delaying navigation. Preloaded the valid Gotham font. Slowed hero headlines to 680ms desktop/600ms mobile, supporting text to 560/520ms plus 80ms delay, and scroll entrances to 560/500ms with gentler easing.
-- Fixed previously suppressed built hero motion by separating load entrances from scroll reveals. Earlier navigation release `dpl_97ZhGfZ4L38gBqFAXFgNBzsYKLSR` passed public Chrome/WebKit navigation and actual moving-frame checks. Evidence: `output/playwright/navigation-release-2026-11-16.json`.

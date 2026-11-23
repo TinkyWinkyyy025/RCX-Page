@@ -64,10 +64,32 @@ document.querySelectorAll('.rcx-form').forEach((form) => {
   const button = form.querySelector('.rcx-form__submit');
   const buttonLabel = button.querySelector('span');
   const originalLabel = buttonLabel.textContent;
+  const enquiry = form.querySelector('[name="enquiry_type"]');
+  const attachment = form.querySelector('[name="attachment"]');
+  const attachmentField = form.querySelector('[data-attachment-field]');
   form.noValidate = true;
+
+  function updateEnquiry() {
+    const isJob = enquiry.value === 'Job Enquiry';
+    attachmentField.hidden = !isJob;
+    attachment.disabled = !isJob;
+    attachment.required = isJob;
+    if (!isJob) {
+      attachment.setCustomValidity('');
+      attachment.removeAttribute('aria-invalid');
+      document.getElementById(`${attachment.id}-error`).hidden = true;
+    }
+  }
+  enquiry.addEventListener('change', updateEnquiry);
+  updateEnquiry();
 
   function validate(field) {
     const error = document.getElementById(`${field.id}-error`);
+    if (field === attachment) {
+      const file = field.files[0];
+      field.setCustomValidity(file && !/\.(pdf|doc|docx)$/i.test(file.name) ? 'Choose a PDF, DOC or DOCX file.' :
+        file && file.size > 5 * 1024 * 1024 ? 'Choose a file no larger than 5 MB.' : '');
+    }
     const valid = field.checkValidity();
     field.setAttribute('aria-invalid', String(!valid));
     error.textContent = valid ? '' : field.validationMessage;
@@ -102,7 +124,8 @@ document.querySelectorAll('.rcx-form').forEach((form) => {
       return;
     }
 
-    const payload = Object.fromEntries(new FormData(form));
+    form.elements.subject.value = `RCX website: ${enquiry.value}`;
+    const payload = new FormData(form);
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), 20000);
     form.setAttribute('aria-busy', 'true');
@@ -113,13 +136,14 @@ document.querySelectorAll('.rcx-form').forEach((form) => {
     try {
       const response = await fetch(form.action, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-        body: JSON.stringify(payload),
+        headers: { Accept: 'application/json' },
+        body: payload,
         signal: controller.signal,
       });
       const result = await response.json();
       if (!response.ok || !result.success) throw new Error('Submission failed');
       form.reset();
+      updateEnquiry();
       fields.forEach((field) => {
         field.removeAttribute('aria-invalid');
         document.getElementById(`${field.id}-error`).hidden = true;

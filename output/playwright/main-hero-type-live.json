@@ -1,0 +1,250 @@
+{
+  "deployment": "dpl_4ZXvVTWQaokaBfia671wbFqBf5xC",
+  "results": [
+    {
+      "engine": "chromium",
+      "route": "/",
+      "width": 375,
+      "heading": "45px",
+      "paragraphs": [
+        "16px",
+        "16px"
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chromium",
+      "route": "/about-us/",
+      "width": 375,
+      "heading": "45px",
+      "paragraphs": [
+        "16px"
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chromium",
+      "route": "/portfolio/",
+      "width": 375,
+      "heading": "45px",
+      "paragraphs": [
+        "16px"
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chromium",
+      "route": "/join-us/",
+      "width": 375,
+      "heading": "45px",
+      "paragraphs": [
+        "16px"
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chromium",
+      "route": "/contact-us/",
+      "width": 375,
+      "heading": "45px",
+      "paragraphs": [
+        "16px"
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chromium",
+      "route": "/news/",
+      "width": 375,
+      "heading": "45px",
+      "paragraphs": [
+        "16px"
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chromium",
+      "route": "/",
+      "width": 1440,
+      "heading": "80px",
+      "paragraphs": [
+        "16px",
+        "16px"
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chromium",
+      "route": "/about-us/",
+      "width": 1440,
+      "heading": "80px",
+      "paragraphs": [
+        "16px"
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chromium",
+      "route": "/portfolio/",
+      "width": 1440,
+      "heading": "80px",
+      "paragraphs": [
+        "16px"
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chromium",
+      "route": "/join-us/",
+      "width": 1440,
+      "heading": "80px",
+      "paragraphs": [
+        "16px"
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chromium",
+      "route": "/contact-us/",
+      "width": 1440,
+      "heading": "80px",
+      "paragraphs": [
+        "16px"
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "chromium",
+      "route": "/news/",
+      "width": 1440,
+      "heading": "80px",
+      "paragraphs": [
+        "16px"
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "webkit",
+      "route": "/",
+      "width": 375,
+      "heading": "45px",
+      "paragraphs": [
+        "16px",
+        "16px"
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "webkit",
+      "route": "/about-us/",
+      "width": 375,
+      "heading": "45px",
+      "paragraphs": [
+        "16px"
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "webkit",
+      "route": "/portfolio/",
+      "width": 375,
+      "heading": "45px",
+      "paragraphs": [
+        "16px"
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "webkit",
+      "route": "/join-us/",
+      "width": 375,
+      "heading": "45px",
+      "paragraphs": [
+        "16px"
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "webkit",
+      "route": "/contact-us/",
+      "width": 375,
+      "heading": "45px",
+      "paragraphs": [
+        "16px"
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "webkit",
+      "route": "/news/",
+      "width": 375,
+      "heading": "45px",
+      "paragraphs": [
+        "16px"
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "webkit",
+      "route": "/",
+      "width": 1440,
+      "heading": "80px",
+      "paragraphs": [
+        "16px",
+        "16px"
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "webkit",
+      "route": "/about-us/",
+      "width": 1440,
+      "heading": "80px",
+      "paragraphs": [
+        "16px"
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "webkit",
+      "route": "/portfolio/",
+      "width": 1440,
+      "heading": "80px",
+      "paragraphs": [
+        "16px"
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "webkit",
+      "route": "/join-us/",
+      "width": 1440,
+      "heading": "80px",
+      "paragraphs": [
+        "16px"
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "webkit",
+      "route": "/contact-us/",
+      "width": 1440,
+      "heading": "80px",
+      "paragraphs": [
+        "16px"
+      ],
+      "overflow": false
+    },
+    {
+      "engine": "webkit",
+      "route": "/news/",
+      "width": 1440,
+      "heading": "80px",
+      "paragraphs": [
+        "16px"
+      ],
+      "overflow": false
+    }
+  ],
+  "errors": []
+}

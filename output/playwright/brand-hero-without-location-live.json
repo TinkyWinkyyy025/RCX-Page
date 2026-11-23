@@ -1,0 +1,76 @@
+{
+  "deployment": "dpl_7ndGBX1AtB8AtgeJpQTTKeGW1csE",
+  "results": [
+    {
+      "slug": "common-space",
+      "heroLocationRemoved": true,
+      "findUsPreserved": true
+    },
+    {
+      "slug": "dancing-fish",
+      "heroLocationRemoved": true,
+      "findUsPreserved": true
+    },
+    {
+      "slug": "fangkong",
+      "heroLocationRemoved": true,
+      "findUsPreserved": true
+    },
+    {
+      "slug": "paperkite-chicken-beer",
+      "heroLocationRemoved": true,
+      "findUsPreserved": true
+    },
+    {
+      "slug": "picaro",
+      "heroLocationRemoved": true,
+      "findUsPreserved": true
+    },
+    {
+      "slug": "the-rabbit-hole",
+      "heroLocationRemoved": true,
+      "findUsPreserved": true
+    },
+    {
+      "slug": "rama-v",
+      "heroLocationRemoved": true,
+      "findUsPreserved": true
+    },
+    {
+      "slug": "suzie-wong",
+      "heroLocationRemoved": true,
+      "findUsPreserved": true
+    },
+    {
+      "slug": "tap-room",
+      "heroLocationRemoved": true,
+      "findUsPreserved": true
+    },
+    {
+      "slug": "tap-tap",
+      "heroLocationRemoved": true,
+      "findUsPreserved": true
+    },
+    {
+      "slug": "the-beer-factory",
+      "heroLocationRemoved": true,
+      "findUsPreserved": true
+    },
+    {
+      "slug": "thai-hou-sek",
+      "heroLocationRemoved": true,
+      "findUsPreserved": true
+    },
+    {
+      "slug": "the-attic",
+      "heroLocationRemoved": true,
+      "findUsPreserved": true
+    },
+    {
+      "slug": "tono-izakaya",
+      "heroLocationRemoved": true,
+      "findUsPreserved": true
+    }
+  ],
+  "errors": []
+}

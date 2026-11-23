@@ -1,0 +1,672 @@
+[
+  {
+    "original": "src/pages/h-contact-us-hero.html",
+    "sha256": "fea8a73a0c579350a369d5c144bf1e4ac794ad951abfc62cdeb8b0bff300f343",
+    "bytes": 6302
+  },
+  {
+    "original": "src/pages/h-contact-us-info.html",
+    "sha256": "53af723365d0350e7e8c2588fa750c51ee8a9c9670a2507cac3b1b974c99f4b9",
+    "bytes": 6720
+  },
+  {
+    "original": "src/pages/h-join-us-bottom.html",
+    "sha256": "422257304a8b2087d7bb3dc5731cb2cddcc69b31a575480ae79cee10314061c4",
+    "bytes": 1124
+  },
+  {
+    "original": "src/pages/h-rcxcard.html",
+    "sha256": "1cc315092f1c3694910142e6d5b4d6d29f836358f95b205426d9767548a6f36e",
+    "bytes": 30218
+  },
+  {
+    "original": "fonts/Gotham Bold.woff2",
+    "sha256": "84883ef419568b7a97a29f0dd81a81a03c856b4183e843a1cb8f2fc30144e6a8",
+    "bytes": 80
+  },
+  {
+    "original": "fonts/Gotham Book.woff2",
+    "sha256": "84883ef419568b7a97a29f0dd81a81a03c856b4183e843a1cb8f2fc30144e6a8",
+    "bytes": 80
+  },
+  {
+    "original": "output/playwright/brand-hero-without-location-375.png",
+    "sha256": "3e62adfc11c5e66183638af707bbb76323dc686d9d90de92c86c46587dc6efd6",
+    "bytes": 258396
+  },
+  {
+    "original": "output/playwright/navigation-rhythm-webkit-live.json",
+    "sha256": "db7cf5f625caea02557c6797ef884a5349f2920b211e6ecf8c9c9d2b8380910e",
+    "bytes": 634
+  },
+  {
+    "original": "output/playwright/portfolio-desktop.png",
+    "sha256": "c56ba22d27020e13b07ec865ee8cfe9f841436d6b8cc501993dbd50160664ad2",
+    "bytes": 678415
+  },
+  {
+    "original": "output/playwright/brand-paperkite-mobile.png",
+    "sha256": "28b16691102a850a06469e857e99210c40a3e5d5f09f30e24ef6432a134c2069",
+    "bytes": 940468
+  },
+  {
+    "original": "output/playwright/responsive-audit-chromium-summary.json",
+    "sha256": "bb36357df65af6851922ce0ef3bb790cbbb7f8c431173bed0107e2a10c085d55",
+    "bytes": 1358
+  },
+  {
+    "original": "output/playwright/responsive-webkit-_portfolio_-320.png",
+    "sha256": "40b795ccd3e90433f247099ba8e36ef89ac890dfd4dfaf63d8cb79bbd11d8c38",
+    "bytes": 788802
+  },
+  {
+    "original": "output/playwright/portfolio-hero-font-1440.png",
+    "sha256": "ba19c2c0b263121ddabdc6d00f5d1f7f21fa5e9a2c466eaf563bc05d244c6593",
+    "bytes": 628458
+  },
+  {
+    "original": "output/playwright/responsive-before-_portfolio_-320.png",
+    "sha256": "ca8f14756a4b922842e7694d670c415e988ac76f56d47138bc94b8e03db41272",
+    "bytes": 590496
+  },
+  {
+    "original": "output/playwright/navigation-final-1280.png",
+    "sha256": "da9af80fdeecff5c92e4c210ebc2a2f91ebf7851386317ae91c2cf0a2f7fc7a3",
+    "bytes": 509850
+  },
+  {
+    "original": "output/playwright/main-hero-type-contact-us-1440.png",
+    "sha256": "b50424fd3b9c2798d08d82b1760e11d4dbebd2b1e4f01449e7ff13343fa5ace6",
+    "bytes": 550768
+  },
+  {
+    "original": "output/playwright/main-hero-type-portfolio-1440.png",
+    "sha256": "80ea877f4c9b9dc96bc6625b05022f3f0a11558df2a86953897a34e7d0ca5ee2",
+    "bytes": 620662
+  },
+  {
+    "original": "output/playwright/navigation-rhythm-chromium-live.json",
+    "sha256": "ddc0129307f1a74a3c594b880f30672386dd9ae2f93e30469733356254cd7864",
+    "bytes": 636
+  },
+  {
+    "original": "output/playwright/portfolio-webp-desktop.png",
+    "sha256": "71efdfa8d7756dde530db8c97d77caee98890b29fb8141835216c344d51def3f",
+    "bytes": 805789
+  },
+  {
+    "original": "output/playwright/navigation-rhythm-chromium-local.json",
+    "sha256": "5a0dffc8f650be013b375b0a4437dd41a064d9fa33f46b63ec43918cb9e9ee0c",
+    "bytes": 627
+  },
+  {
+    "original": "output/playwright/contact-form-390.png",
+    "sha256": "b931ff748a85e7592ca864b1fd5471ad9e49324a4a0ee706d1805461d54b9488",
+    "bytes": 74494
+  },
+  {
+    "original": "output/playwright/main-hero-type-portfolio-375.png",
+    "sha256": "1a9932de7745dc686b957217fe9433db61fb4ea9545f98aed794d241fc219ea6",
+    "bytes": 245367
+  },
+  {
+    "original": "output/playwright/responsive-home-stats-chromium.png",
+    "sha256": "14289fb93a3e9671f1ae0ed3e56d2555dbdd2ecb55a487f95f2766fc59452ef9",
+    "bytes": 39812
+  },
+  {
+    "original": "output/playwright/responsive-jobs-before-320.png",
+    "sha256": "842cf905804b298178c4ccf0f6428a63f3e856c84da73bcb31cd652e3a1e2c56",
+    "bytes": 35330
+  },
+  {
+    "original": "output/playwright/hero-motion-webkit-local.json",
+    "sha256": "1bfb8df70f978e4da0fed713770512102222c7d7b59f61a8f40dc2fadc344477",
+    "bytes": 242196
+  },
+  {
+    "original": "output/playwright/live-qa-report.md",
+    "sha256": "85cee537d4a92601d341899f336053e57875cff56a878fb3be1cf02da1f0bdb0",
+    "bytes": 3369
+  },
+  {
+    "original": "output/playwright/brand-description-uniform-320.png",
+    "sha256": "8e09938c7f1963665d70779db38898ffecc8cd2ca228b34ce508b363d5558e5c",
+    "bytes": 119885
+  },
+  {
+    "original": "output/playwright/shared-footer-1280.png",
+    "sha256": "b477f0e641fbfc32025fff671ff55667ba54b36fa1d14f035bf39fb693fbe8fe",
+    "bytes": 45054
+  },
+  {
+    "original": "output/playwright/responsive-audit-summary.json",
+    "sha256": "7f84abae895091bdccd46642f4a452185481ee869e4a8981b6d83eacbd4e5b4b",
+    "bytes": 3009
+  },
+  {
+    "original": "output/playwright/navigation-final-375.png",
+    "sha256": "25ebc2da93873b829f49d7c01e3256be785b46d6bed1e04c376bac000600bcab",
+    "bytes": 30840
+  },
+  {
+    "original": "output/playwright/natural-scroll-preview.webm",
+    "sha256": "ff57bf61966d38e7be273d435ec587a8fc79901622f1c8e467b03ffd8fb61392",
+    "bytes": 1659702
+  },
+  {
+    "original": "output/playwright/brand-hero-without-location-1440.png",
+    "sha256": "0c0cf6d570519d00f749e74ed9bd6b4dda665b4d841f22376e4b15aa42e1be79",
+    "bytes": 894942
+  },
+  {
+    "original": "output/playwright/brand-description-uniform-1440.png",
+    "sha256": "22f761a2f6ab2aa23188622303bd69d677e9ed3e679849c561bd106c26095f76",
+    "bytes": 133121
+  },
+  {
+    "original": "output/playwright/portfolio-webp-mobile.png",
+    "sha256": "f9dbb3064a8b9aca23a9d18e993e791a2902ab4fcb0adf80feac740afd2136b6",
+    "bytes": 233945
+  },
+  {
+    "original": "output/playwright/home-mobile.png",
+    "sha256": "42af02afb80cd9ae318055b037016ab3ab6e5cefa5568a7ef653b071a49aa61a",
+    "bytes": 422595
+  },
+  {
+    "original": "output/playwright/brand-socials-390.png",
+    "sha256": "20515163e5bcffa7c4735381ead0b2113175ee709dc3128f922cae7a961636b9",
+    "bytes": 77269
+  },
+  {
+    "original": "output/playwright/responsive-audit-webkit-summary.json",
+    "sha256": "2ba4f166786c848bcb0d5181cee8e99f72f0312ec0c0c50bbeba03a70baffb7c",
+    "bytes": 1358
+  },
+  {
+    "original": "output/playwright/taste-id-1440.png",
+    "sha256": "0aa3df31eb2a388c27bbf1e2fb4dd799480d0c5ec1eef9eba70656cad7b919ea",
+    "bytes": 9546
+  },
+  {
+    "original": "output/playwright/hero-motion-chromium-live.json",
+    "sha256": "973ae1d9fc51536a9bc34af9d60f2a147f6062080f23c42d2128912466281d9e",
+    "bytes": 260521
+  },
+  {
+    "original": "output/playwright/main-hero-type-contact-us-375.png",
+    "sha256": "601257d2325020323a6f67d40c9df84a88deb55ef589fcefedab59ad122a8c01",
+    "bytes": 173102
+  },
+  {
+    "original": "output/playwright/contact-mobile-final.png",
+    "sha256": "675e56857617c261e5c0312c7003878ee6034093487ac0dc188283ce507f3bec",
+    "bytes": 234953
+  },
+  {
+    "original": "output/playwright/flipbook-live-qa.json",
+    "sha256": "2a2ab81d14643ec069d016f43f1cec7bf980b957da670d61c790096ac52ff478",
+    "bytes": 473
+  },
+  {
+    "original": "output/playwright/final-layout-webkit.json",
+    "sha256": "2ba4f166786c848bcb0d5181cee8e99f72f0312ec0c0c50bbeba03a70baffb7c",
+    "bytes": 1358
+  },
+  {
+    "original": "output/playwright/navigation-rhythm-webkit-local.json",
+    "sha256": "fadbba4f0b947fa3fb2b4f8863c180988772345c657151159340aa9baa923150",
+    "bytes": 625
+  },
+  {
+    "original": "output/playwright/brand-visit-purple-live.png",
+    "sha256": "192451a131e0b00ab6542af2660210d2757661453f6af9ee1ead207210866c17",
+    "bytes": 29620
+  },
+  {
+    "original": "output/playwright/responsive-gallery-webkit-landscape.png",
+    "sha256": "22193b4ce4f38695853f1a250c05354f997332c6a59c8e6229433bae310f2224",
+    "bytes": 25766
+  },
+  {
+    "original": "output/playwright/reference-home-animation.png",
+    "sha256": "24fe8112c672c3ee91c9faa67b73f8ee9889132370d69579b5df270b8f085d43",
+    "bytes": 1125420
+  },
+  {
+    "original": "output/playwright/responsive-before-_-320.png",
+    "sha256": "4440824690ac9c4b4b369b1fd108e7e1216ec05c627f08b7127728168526891e",
+    "bytes": 672344
+  },
+  {
+    "original": "output/playwright/responsive-audit-webkit-live.json",
+    "sha256": "b4b7d322c82c705f617e9d83c43ad2fdc0a0df0b64021e298d67cb1790a78c7f",
+    "bytes": 20956
+  },
+  {
+    "original": "output/playwright/responsive-before-_contact-us_-320.png",
+    "sha256": "5d28caf0c83849e120cc1850781816324b4fa25f10fbbded4c74e8b4fd3ad8e6",
+    "bytes": 253197
+  },
+  {
+    "original": "output/playwright/careers-submission-qa.json",
+    "sha256": "efcf6113956a2645bee1883db1f50e0a9981d360a0df9be30f215567147a44f2",
+    "bytes": 176
+  },
+  {
+    "original": "output/playwright/brand-socials-live.png",
+    "sha256": "2bb31040587a64dfbe0ac45a9214304fa6d1606ea3f04fd129e21a619b4cbc37",
+    "bytes": 83885
+  },
+  {
+    "original": "output/playwright/responsive-gallery-chromium-landscape.png",
+    "sha256": "3fa35b2b8b4be1cb29d5e77f92acb7311aa3d03769f9cc535f23e1d46d4c951f",
+    "bytes": 55045
+  },
+  {
+    "original": "output/playwright/contact-desktop.png",
+    "sha256": "a87f0403694f6064f225a43169e0c8288ff3fbdd855d61f193b41e93281e0f6f",
+    "bytes": 529034
+  },
+  {
+    "original": "output/playwright/main-hero-type-local.json",
+    "sha256": "1fd46290efbc9789275178c28dbcc2842cdac25ef378eef4874245e0fc778ef4",
+    "bytes": 21584
+  },
+  {
+    "original": "output/playwright/home-mobile-viewport.png",
+    "sha256": "dbc9c8b8e588f44612c7700c70e50312a727bb7891984c438c02141f1cefe485",
+    "bytes": 374214
+  },
+  {
+    "original": "output/playwright/responsive-webkit-_-320.png",
+    "sha256": "bc2f689a62d05603a4044bd90d92e84960d7cc32a341114baede73d4823b68be",
+    "bytes": 926745
+  },
+  {
+    "original": "output/playwright/responsive-careers-webkit-320.png",
+    "sha256": "9ce63b0cce809158ff3dc4a9cb95b6cc96243e64caaf2f756e75eb54892af62a",
+    "bytes": 29033
+  },
+  {
+    "original": "output/playwright/careers-form-390.png",
+    "sha256": "bfce757863ca10c2989e78846b38a67279dd60dc3cd0faa9846ae939341527ad",
+    "bytes": 101164
+  },
+  {
+    "original": "output/playwright/taste-id-1440-loaded.png",
+    "sha256": "871acaae085d62a59084ee7e0e9677726c456945f1753cd5e3f3c0b747ec038f",
+    "bytes": 619385
+  },
+  {
+    "original": "output/playwright/responsive-chromium-_portfolio_paperkite-chicken-beer_-320.png",
+    "sha256": "1ad4bcce37500a676764bffd053db7b5a464ca87fcd20c02b3f717656592784f",
+    "bytes": 416323
+  },
+  {
+    "original": "output/playwright/brand-expanded-390.png",
+    "sha256": "2ccd2f1770d3170774b89b6baa23e8b49995c6cf7b308df819642cc36d9dcbb4",
+    "bytes": 223003
+  },
+  {
+    "original": "output/playwright/brand-expanded-1280.png",
+    "sha256": "784a1842cd1bbf3a8ee3dd06f773c42950f6ec6aece8815970ca2affb26d7b39",
+    "bytes": 238424
+  },
+  {
+    "original": "output/playwright/mobile-hero-wait.png",
+    "sha256": "bd694e2b3b0674dc067cdc9049e5c6732168c08bbe37e2799867828e49cb84ed",
+    "bytes": 383783
+  },
+  {
+    "original": "output/playwright/main-hero-type-home-375.png",
+    "sha256": "72fff3ed9f1908126625214a8f3f215af43a147a515c28e7ec701b3f15622eb2",
+    "bytes": 342519
+  },
+  {
+    "original": "output/playwright/contact-form-1280.png",
+    "sha256": "8f98e3c8245103ebe807b81b5395e269ce8c89e109059503b0434ddf9ff53e08",
+    "bytes": 83751
+  },
+  {
+    "original": "output/playwright/main-hero-type-home-1440.png",
+    "sha256": "b5d1bdc01aec2f6482c5ccfea55ae4760a7490b182bf4cf1bc1f7f0f6e47721c",
+    "bytes": 1372000
+  },
+  {
+    "original": "output/playwright/responsive-webkit-_portfolio_paperkite-chicken-beer_-320.png",
+    "sha256": "3706daf3242aaf8773188755869373fd366d6e1b10d704093f219638dd04d875",
+    "bytes": 561523
+  },
+  {
+    "original": "output/playwright/responsive-interactions-before.json",
+    "sha256": "6975cb446e49432105c3e9124e77c95ac8f57024923eba40525ce9b1aa478bb2",
+    "bytes": 6429
+  },
+  {
+    "original": "output/playwright/responsive-before-_portfolio_paperkite-chicken-beer_-320.png",
+    "sha256": "441a953df4c6d0fdc8351b2a3ffe85371d89e3044f9ccab89b5403a74678d4a1",
+    "bytes": 416324
+  },
+  {
+    "original": "output/playwright/brand-visit-purple-mobile.png",
+    "sha256": "192451a131e0b00ab6542af2660210d2757661453f6af9ee1ead207210866c17",
+    "bytes": 29620
+  },
+  {
+    "original": "output/playwright/careers-form-1280.png",
+    "sha256": "7fb009bfbfc04cd0429e38693d7382411c005788aef0c63ecadd9d9bc17102c9",
+    "bytes": 110177
+  },
+  {
+    "original": "output/playwright/responsive-webkit-_contact-us_-320.png",
+    "sha256": "d3403929cddb257b1e0665083d6fd07502b2281b929dfefd46678c8ede9058b7",
+    "bytes": 311752
+  },
+  {
+    "original": "output/playwright/responsive-chromium-_portfolio_-320.png",
+    "sha256": "bf70560d2d900307290aade211e4e09d733257266ea747b08901797036771c9c",
+    "bytes": 593387
+  },
+  {
+    "original": "output/playwright/responsive-audit-live-summary.json",
+    "sha256": "945556f6db6eae9ad0d6506174832516cfff70a0c149822839e0424a46434d63",
+    "bytes": 1357
+  },
+  {
+    "original": "output/playwright/flipbook-live-qa.png",
+    "sha256": "fdbb929f467008d3d99009ea908e10bd8ae8e7bb5843899e05cd327f8a60ebdc",
+    "bytes": 102419
+  },
+  {
+    "original": "output/playwright/responsive-audit-chromium-live.json",
+    "sha256": "abfc90e163526f6ee8cfb9c2858f763fdf87cd426b15ef6aa219266b6a7d7869",
+    "bytes": 8739
+  },
+  {
+    "original": "output/playwright/responsive-audit-chromium.json",
+    "sha256": "7cd42bc5539b9afd9cbb1f3a4c03bc5af18a367725226c552856a4d3d936b622",
+    "bytes": 8730
+  },
+  {
+    "original": "output/playwright/responsive-audit-webkit.json",
+    "sha256": "d77f77e0066f36cd5ca061a4b7b02362de640497c15ad065459d155083c2a678",
+    "bytes": 20947
+  },
+  {
+    "original": "output/playwright/comfortable-large-type-job.png",
+    "sha256": "74932a177a784926509a71dcf6627bca7a84d97885ca3fd7bbcc297f4639c4c8",
+    "bytes": 39024
+  },
+  {
+    "original": "output/playwright/comfortable-carousel-chromium.png",
+    "sha256": "df3fa31e013d2349c4df857ba0590585955058901c835b1731cbcc5568044ba6",
+    "bytes": 8158
+  },
+  {
+    "original": "output/playwright/hero-motion-chromium-local.json",
+    "sha256": "dc0b1feebb6a7f8f64a69ca38a8533562175e5b0beb99b418ec6a74c41960f17",
+    "bytes": 260857
+  },
+  {
+    "original": "output/playwright/natural-motion-desktop.png",
+    "sha256": "5f58e52d96770d1209c484c76046ce3271c0d7e2c5763f66a1c5b94d80d8c1d2",
+    "bytes": 120986
+  },
+  {
+    "original": "output/playwright/responsive-audit.json",
+    "sha256": "db4d1564d8d25926d221877d6978adcfe44b729b2a3f0a0275f8e09be96693d1",
+    "bytes": 88439
+  },
+  {
+    "original": "output/playwright/portfolio-hero-font-375.png",
+    "sha256": "b8bfc4f7fc609d093f44be22983bb67439bf73fe1077018e7adf1bf5808bf235",
+    "bytes": 246768
+  },
+  {
+    "original": "output/playwright/taste-id-390.png",
+    "sha256": "b4203286082dfcd0bd3ccbc9592824b157d4ca547764b141736688e1356c0571",
+    "bytes": 103774
+  },
+  {
+    "original": "output/playwright/portfolio-hero-font-local.json",
+    "sha256": "4a496ac91579cb2e946de40774577fa647706b84842e56b039c1dc2c3c35782a",
+    "bytes": 5452
+  },
+  {
+    "original": "output/playwright/natural-motion-webkit.json",
+    "sha256": "efe15d49798b10e1269f4cde3f7a0252f9240b8a7035e70af10b6bc891717a23",
+    "bytes": 7649
+  },
+  {
+    "original": "output/playwright/brand-visit-purple-desktop.png",
+    "sha256": "edd4bec4e5ed690fa5c0220a7b6af0499a5289fb924073369848a78262ef111c",
+    "bytes": 34711
+  },
+  {
+    "original": "output/playwright/shared-footer-live.png",
+    "sha256": "b477f0e641fbfc32025fff671ff55667ba54b36fa1d14f035bf39fb693fbe8fe",
+    "bytes": 45054
+  },
+  {
+    "original": "output/playwright/home-desktop.png",
+    "sha256": "eb1f5177006cac7dc53dfc788aae11e2dbe3f896f3320407e918c613439bbb83",
+    "bytes": 1749424
+  },
+  {
+    "original": "output/playwright/comfortable-carousel-webkit.png",
+    "sha256": "24ec04de4780afa4f56af80142d3923a2bcc711744d5f885d681003be2d92ada",
+    "bytes": 9823
+  },
+  {
+    "original": "output/playwright/responsive-chromium-_about-us_-320.png",
+    "sha256": "5cc37078baccf0768f70787efa2883c5fccddb78769c5b56a6d322566213e9df",
+    "bytes": 510688
+  },
+  {
+    "original": "output/playwright/shared-footer-390.png",
+    "sha256": "2aa44a628a73002582706588fa0258dc085c341e5af366b2d0aa949dc531f640",
+    "bytes": 47188
+  },
+  {
+    "original": "output/playwright/brand-paperkite-chicken-beer-desktop.png",
+    "sha256": "b04da71cc1f89220ce5686d501ccd61b3ea98645c0a2ef8c0e495b43523865a4",
+    "bytes": 2127509
+  },
+  {
+    "original": "output/playwright/responsive-home-stats-webkit.png",
+    "sha256": "a3575a71019838d9b0d0617e84f32aaaec0be26131c63fc3ecb81e5136185b5f",
+    "bytes": 123098
+  },
+  {
+    "original": "output/playwright/natural-motion-chromium.json",
+    "sha256": "17bc60d7e5c6f77e7b4aabad59a500d3860cc496ba61d024bc8582d251306ca0",
+    "bytes": 8496
+  },
+  {
+    "original": "output/playwright/brand-description-uniform-local.json",
+    "sha256": "b296cb7e2b586c7b649d5028a7ab21f36f10ab8a39c3ea9c2abab94ef6382ce8",
+    "bytes": 10368
+  },
+  {
+    "original": "output/playwright/responsive-gallery-before-landscape.png",
+    "sha256": "cc59dddf51bbab0585615dafb67e5cc5ae8f230208580e112fcf57612e8fd6c6",
+    "bytes": 79656
+  },
+  {
+    "original": "output/playwright/home-desktop-final.png",
+    "sha256": "ccdf803b5a18b6a02708a734e63306e285ee056e7a1cbc9e8849bd9887628e8b",
+    "bytes": 2719745
+  },
+  {
+    "original": "output/playwright/responsive-chromium-_contact-us_-320.png",
+    "sha256": "300a5a4c79a6a0ea8f340c22897e01db059316d7aca3a4ef12cc5e57a4674958",
+    "bytes": 253838
+  },
+  {
+    "original": "output/playwright/home-mobile-final.png",
+    "sha256": "089dc4f142551809faf9b2ffddbe34072f010b5c97a39814ae6cd3ac51d41e34",
+    "bytes": 966758
+  },
+  {
+    "original": "output/playwright/responsive-chromium-_-320.png",
+    "sha256": "40e8f126d222e9b1a6e782aa4b975981ba7c4467e639302c0b1aade885e39c31",
+    "bytes": 636746
+  },
+  {
+    "original": "output/playwright/brand-dancing-fish-desktop.png",
+    "sha256": "a98e96408842fe7ef1175f5f5984eaa853943ad58f3b25d8d90ed8715201dad4",
+    "bytes": 2929843
+  },
+  {
+    "original": "output/playwright/contact-desktop-final.png",
+    "sha256": "ebda3730cd1de3ffe4b8b408241322123991f25d5f60996ea5b595ecb4f1afd0",
+    "bytes": 598748
+  },
+  {
+    "original": "output/playwright/brand-hero-without-location-local.json",
+    "sha256": "f83a1076799c8dda0f132d3d322746d376a8a14df33a69c80c28035b20bd69ed",
+    "bytes": 7874
+  },
+  {
+    "original": "output/playwright/deploy-2026-11-16.json",
+    "sha256": "00320e836fe8c8d3afb573b8bb5b011910e803fe27225b2248d7b02465b04120",
+    "bytes": 1654
+  },
+  {
+    "original": "output/playwright/final-layout-chromium.json",
+    "sha256": "2ba4f166786c848bcb0d5181cee8e99f72f0312ec0c0c50bbeba03a70baffb7c",
+    "bytes": 1358
+  },
+  {
+    "original": "output/playwright/responsive-publuu-live-390.png",
+    "sha256": "4e99b1e83fc8e4f8751117261ec37ac04f7b70d29e419735eb7cc287eb80b793",
+    "bytes": 5413
+  },
+  {
+    "original": "output/playwright/responsive-webkit-_about-us_-320.png",
+    "sha256": "d425879d0340de53c44e95691607acd4fb6271961b8f359285e8f96b5853c8c9",
+    "bytes": 639902
+  },
+  {
+    "original": "output/playwright/brand-socials-1280.png",
+    "sha256": "2bb31040587a64dfbe0ac45a9214304fa6d1606ea3f04fd129e21a619b4cbc37",
+    "bytes": 83885
+  },
+  {
+    "original": "output/playwright/brand-paperkite-live.png",
+    "sha256": "26749ac09d4badc1b35a7b38874d3a94c304222ce3e9cbcf0950605316a34962",
+    "bytes": 765623
+  },
+  {
+    "original": "output/playwright/responsive-before-_about-us_-320.png",
+    "sha256": "8e7706790bbfbb7e7535feb54fbe92e18c99cba6774f2608124a8dae4c1f0868",
+    "bytes": 509991
+  },
+  {
+    "original": "output/playwright/live-pages-audit.json",
+    "sha256": "f13745c426e37c4204e2a8ff53e39ccc4cb568fc75b4a213e8ddc5880615a375",
+    "bytes": 110436
+  },
+  {
+    "original": "output/playwright/natural-motion-video/page@e5db41dd2eb723912a08f5d9b38da5e0.webm",
+    "sha256": "bf31ffc8a163815ab33dbfffcc45cc3775dce7b0f736960a899b0846b184d438",
+    "bytes": 1762786
+  },
+  {
+    "original": "output/playwright/natural-motion-video/page@a2727ee6a2754ce5ac2bf409d00faf82.webm",
+    "sha256": "ff57bf61966d38e7be273d435ec587a8fc79901622f1c8e467b03ffd8fb61392",
+    "bytes": 1659702
+  },
+  {
+    "original": ".playwright-cli/page-2026-11-14T13-13-26-830Z.yml",
+    "sha256": "51603784ecd666a2e2a56f7579eb4af1b408ac456c06183de048b4af42196cc2",
+    "bytes": 5664
+  },
+  {
+    "original": ".playwright-cli/page-2026-11-13T10-48-24-971Z.yml",
+    "sha256": "8fac3fbe8e2b138d65db4f75b94707cc042aca4445f161aef931e4218f328a81",
+    "bytes": 11489
+  },
+  {
+    "original": ".playwright-cli/page-2026-11-14T11-33-26-659Z.yml",
+    "sha256": "32522d50f7ec79ad3eee8e2f7c2167b6a58464ad3a2237c99b6db37f892a9f07",
+    "bytes": 14322
+  },
+  {
+    "original": ".playwright-cli/page-2026-11-13T11-10-16-799Z.yml",
+    "sha256": "32522d50f7ec79ad3eee8e2f7c2167b6a58464ad3a2237c99b6db37f892a9f07",
+    "bytes": 14322
+  },
+  {
+    "original": ".playwright-cli/page-2026-11-15T12-22-24-881Z.yml",
+    "sha256": "c040e5f1c2a563e8e588caf530b0cf918b4d63f4a4fb193d329b5b6c7bc86903",
+    "bytes": 12617
+  },
+  {
+    "original": ".playwright-cli/console-2026-11-15T12-05-25-780Z.log",
+    "sha256": "8550395838838d3a91235dca0096c99943e022b80b6c9a2bc35ab260ca3fbcda",
+    "bytes": 860
+  },
+  {
+    "original": ".playwright-cli/console-2026-11-13T11-10-15-127Z.log",
+    "sha256": "7fee04e303090c8c5cfcf2b7c2a404173ea43951db700e81de3b9261e94c6d4a",
+    "bytes": 693
+  },
+  {
+    "original": ".playwright-cli/console-2026-11-13T10-48-22-349Z.log",
+    "sha256": "bd055eb4794f22869a5b47d5c9759c95f9e7f5cf7610497d786dc03ce13deac9",
+    "bytes": 215
+  },
+  {
+    "original": ".playwright-cli/page-2026-11-14T12-38-29-114Z.yml",
+    "sha256": "0b98e92569b5ef08dfee60b9def6eefd3aec79712f19593e1bfb78840da4546b",
+    "bytes": 7913
+  },
+  {
+    "original": ".playwright-cli/page-2026-11-14T11-33-57-292Z.yml",
+    "sha256": "8ae0e5b585ba68ce1f3df33e4f8952b287b31ed83a227fc4689252891a4ea51e",
+    "bytes": 5071
+  },
+  {
+    "original": ".playwright-cli/page-2026-11-14T12-48-00-512Z.yml",
+    "sha256": "31b6716161bb54443c6a06bb2a67afb8f89c0018e94da1f1b72143e28436db31",
+    "bytes": 8633
+  },
+  {
+    "original": ".playwright-cli/page-2026-11-15T12-05-27-594Z.yml",
+    "sha256": "3b6866a50861a5b9562c21a93509d17e7e85f1b81cc18b1b5c9cbac1f96bc14e",
+    "bytes": 14985
+  },
+  {
+    "original": ".playwright-cli/page-2026-11-14T13-45-22-531Z.yml",
+    "sha256": "9374784ac4486069568e18a5979ab32d70b7bce93f4681d65e53bc0e96afd025",
+    "bytes": 10144
+  },
+  {
+    "original": ".playwright-cli/console-2026-11-14T11-33-24-567Z.log",
+    "sha256": "010c451497becc696127d60edbe0c7f99491f8a2549ed56363cd5200c558fd9c",
+    "bytes": 215
+  },
+  {
+    "original": ".playwright-cli/console-2026-11-14T13-13-26-550Z.log",
+    "sha256": "d6ac44e828365e3e74f6ae1f4aeee57c56d3901a7359504060a781da22b814ad",
+    "bytes": 149
+  },
+  {
+    "original": ".playwright-cli/page-2026-11-14T12-35-35-989Z.yml",
+    "sha256": "60dcb8caa71fc5902b6e85c824fdb48fb4d8876efa0617d69b144f6649f6aa02",
+    "bytes": 8120
+  },
+  {
+    "original": ".playwright-cli/page-2026-11-15T11-48-31-815Z.yml",
+    "sha256": "79cb1b2860a895b59e1ceafaa285453b2b8ad70cc0ea8651946ac0a1b1bd2267",
+    "bytes": 8386
+  },
+  {
+    "original": ".playwright-cli/console-2026-11-14T13-45-22-262Z.log",
+    "sha256": "2d1b3617e565db4658bd7c4647cb4f54e0340088bd63867e850312eb98940c40",
+    "bytes": 305
+  }
+]

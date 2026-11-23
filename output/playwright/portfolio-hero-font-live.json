@@ -1,0 +1,58 @@
+{
+  "deployment": "dpl_Bcq16ty6Nc5QvXGFFxbawFDGn3BJ",
+  "results": [
+    {
+      "engine": "chromium",
+      "width": 375,
+      "family": "Montserrat, system-ui, sans-serif",
+      "weight": "900",
+      "size": "45px",
+      "highlight": "Purpose.",
+      "highlightFamily": "Georgia, \"Times New Roman\", serif",
+      "highlightStyle": "italic",
+      "paragraph": "16px",
+      "overflow": false
+    },
+    {
+      "engine": "chromium",
+      "width": 1440,
+      "family": "Montserrat, system-ui, sans-serif",
+      "weight": "900",
+      "size": "80px",
+      "highlight": "Purpose.",
+      "highlightFamily": "Georgia, \"Times New Roman\", serif",
+      "highlightStyle": "italic",
+      "paragraph": "16px",
+      "overflow": false,
+      "renderedFonts": [
+        "Georgia",
+        "Gotham Medium"
+      ]
+    },
+    {
+      "engine": "webkit",
+      "width": 375,
+      "family": "Montserrat, system-ui, sans-serif",
+      "weight": "900",
+      "size": "45px",
+      "highlight": "Purpose.",
+      "highlightFamily": "Georgia, Times New Roman, serif",
+      "highlightStyle": "italic",
+      "paragraph": "16px",
+      "overflow": false
+    },
+    {
+      "engine": "webkit",
+      "width": 1440,
+      "family": "Montserrat, system-ui, sans-serif",
+      "weight": "900",
+      "size": "80px",
+      "highlight": "Purpose.",
+      "highlightFamily": "Georgia, Times New Roman, serif",
+      "highlightStyle": "italic",
+      "paragraph": "16px",
+      "overflow": false
+    }
+  ],
+  "errors": []
+}

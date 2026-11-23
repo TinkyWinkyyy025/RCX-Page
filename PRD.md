@@ -1,3 +1,7 @@
+# Source file locations
+
+Active page exports live in `src/pages/`; the shared `h-footer.html` lives in `src/components/`. The unused standalone contact hero/info, join-us bottom, and RCX card exports were archived in `archive/other-unused-files-2026-11-19/src/pages/`. The font list below is historical; only Gotham Medium is currently valid and used.
+
 # Product Requirements Document
 ## RCX Group — Brandscape Launch Pages
 

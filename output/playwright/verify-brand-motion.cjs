@@ -1,7 +1,7 @@
 const { chromium } = require('playwright');
 const fs = require('node:fs');
 const assert = require('node:assert/strict');
-const brands = JSON.parse(fs.readFileSync('brand-data.json', 'utf8'));
+const brands = JSON.parse(fs.readFileSync('src/data/brand-data.json', 'utf8'));
 const base = process.env.RCX_QA_URL || 'http://127.0.0.1:8123';
 (async () => {
   const browser = await chromium.launch({ channel: 'chrome' });

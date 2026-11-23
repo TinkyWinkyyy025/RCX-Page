@@ -1,0 +1,86 @@
+{
+  "deployment": "dpl_97ZhGfZ4L38gBqFAXFgNBzsYKLSR",
+  "project": "rcx-website",
+  "target": "production",
+  "staged": "https://rcx-website-o47syj6va-jys-projects-c39d0072.vercel.app",
+  "checks": [
+    {
+      "file": "motion.css",
+      "match": true,
+      "sha256": "797caaabb81fbc2d1c63dc97a0a3e56d98927ccd725099487e0bfd52aef524e1"
+    },
+    {
+      "file": "index.html",
+      "match": true,
+      "sha256": "8bcb4db2bab9b4bed5121bfe9a521a403cc1fa7963e882222d8091f2dd13473f"
+    },
+    {
+      "file": "site.js",
+      "match": true,
+      "sha256": "f1749718eec62fa5053f7fc4faa4bd743b9e0e983326bb4c8151e305dd524f04"
+    },
+    {
+      "file": "site.css",
+      "match": true,
+      "sha256": "c07979e99958f53ce78c73f89a4df3bbd06a0830c8a2b59d5b764237fa6c086e"
+    }
+  ],
+  "promoted": true,
+  "live": "https://rcx-website.vercel.app/",
+  "liveNavigation": {
+    "chromium": {
+      "pageChecks": 40,
+      "transitions": [
+        {
+          "width": 375,
+          "from": "home",
+          "to": "portfolio",
+          "active": true,
+          "finished": true,
+          "duration": "0.24s",
+          "headerAnimation": "none"
+        },
+        {
+          "width": 1280,
+          "from": "home",
+          "to": "portfolio",
+          "active": true,
+          "finished": true,
+          "duration": "0.24s",
+          "headerAnimation": "none"
+        }
+      ],
+      "errors": []
+    },
+    "webkit": {
+      "pageChecks": 40,
+      "transitions": [
+        {
+          "width": 375,
+          "from": "home",
+          "to": "portfolio",
+          "active": true,
+          "finished": true,
+          "duration": "0.24s",
+          "headerAnimation": "none"
+        },
+        {
+          "width": 1280,
+          "from": "home",
+          "to": "portfolio",
+          "active": true,
+          "finished": true,
+          "duration": "0.24s",
+          "headerAnimation": "none"
+        }
+      ],
+      "errors": []
+    }
+  },
+  "liveHero": {
+    "engine": "chromium",
+    "normalChecks": 40,
+    "reducedChecks": 20,
+    "errors": []
+  }
+}
