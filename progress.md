@@ -6,6 +6,8 @@ RCX Group is a static site with 21 routes (including the unlinked `/rcxcard/` pa
 
 ## 2026-11-29
 
+- Updated the SnoozeKL @ Kepong Gi Square telephone number to 018-256 8999.
+
 - Added the HQ staff applicability note below the Join Us benefits grid; verified at mobile and desktop widths and published deployment `dpl_5TEeCCY6AD5NLvfbemVVQhJKjgNk`.
 
 - Updated Join Us benefit cards to use each benefit name as the white heading, removing the separate gold label and former headline while preserving descriptions. Published deployment `dpl_DgafndXq5VNGzMCE8vEKm4R2ZYSh` and verified all eight headings on the live page.
