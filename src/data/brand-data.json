@@ -392,7 +392,11 @@
       "/images/brands/picaro/AB8I8360.webp",
       "/images/brands/picaro/CZ4A2032.webp",
       "/images/brands/picaro/CZ4A2828.webp",
-      "/images/brands/picaro/PCR_Crab Paella.webp"
+      "/images/brands/picaro/PCR_Crab Paella.webp",
+      "/images/brands/picaro/1.webp",
+      "/images/brands/picaro/2.webp",
+      "/images/brands/picaro/3.webp",
+      "/images/brands/picaro/AB8I2997 e.webp"
     ],
     "name": "PICARO",
     "category": "Spanish tapas & bar",
@@ -477,11 +481,11 @@
   },
   "rama-v": {
     "source": "https://rcxgroup.wpcomstaging.com/portfolio/rama-v/",
-    "tagline": "A Timeless Sanctuary in the Heart of Kuala Lumpur",
+    "tagline": "A Modern Thai Sanctuary in the Heart of Kuala Lumpur",
     "story": [
-      "A hidden sanctuary in the heart of Kuala Lumpur, Rama V has been redefining Thai dining since 1995. Set within a charming stand-alone bungalow, it offers an oasis of calm where authentic Thai flavours meet modern elegance.",
-      "From the elegant main dining hall to private chalets and the serene Fa-Ying Garden, every space is thoughtfully designed for intimate occasions — from romantic dinners and corporate gatherings to weddings.",
-      "Guided by a philosophy of affordable luxury, Rama V combines timeless Thai traditions with contemporary touches, delivering warm hospitality and culinary excellence that have made it a beloved destination for three decades."
+      "Since 1995, Rama V has welcomed guests to experience authentic Thai cuisine in a distinctive stand-alone bungalow in the heart of Kuala Lumpur. Tucked away from the bustle of the city, it offers a tranquil setting where Thai flavours, warm hospitality and a sense of occasion come together.",
+      "With its main dining hall, private chalets and Fa-Ying Garden, Rama V offers a distinctive setting for intimate dinners, family celebrations, corporate gatherings, weddings and private events.",
+      "For over three decades, Rama V has remained true to the traditions and flavours at the heart of Thai cuisine while continuing to evolve with the times. Today, it remains a much-loved Kuala Lumpur dining destination, bringing people together over authentic Thai food, thoughtful hospitality and memorable experiences."
     ],
     "awards": [
       {
@@ -608,7 +612,7 @@
     "name": "Rama V",
     "category": "Fine Thai dining",
     "region": "Kuala Lumpur, Malaysia",
-    "story_heading": "A Timeless Sanctuary in the Heart of Kuala Lumpur",
+    "story_heading": "A Modern Thai Sanctuary in the Heart of Kuala Lumpur",
     "logo": "/images/brands/rama-v/RamaV_logo.webp",
     "hero_position": "center"
   },
@@ -669,7 +673,12 @@
       "/images/brands/suzie-wong/gallery-5.webp",
       "/images/brands/suzie-wong/gallery-6.webp",
       "/images/brands/suzie-wong/gallery-7.webp",
-      "/images/brands/suzie-wong/gallery-8.webp"
+      "/images/brands/suzie-wong/gallery-8.webp",
+      "/images/brands/suzie-wong/1.webp",
+      "/images/brands/suzie-wong/2.webp",
+      "/images/brands/suzie-wong/3.webp",
+      "/images/brands/suzie-wong/4.webp",
+      "/images/brands/suzie-wong/5.webp"
     ],
     "name": "Suzie Wong",
     "category": "Modern Chinese dinner & show",
@@ -680,12 +689,9 @@
   },
   "tap-room": {
     "source": "https://rcxgroup.wpcomstaging.com/portfolio/tap-room/",
-    "tagline": "Malaysia’s Premier Craft Beer Microbrewery Experience Centre",
+    "tagline": "From the Hills to the Sky.",
     "story": [
-      "Tap Room KL is a unique dining and entertainment destination that brings together the best of craft beer and delicious food. The venue is home to Malaysia’s own craft beer brand, PAPERKITE, and offers a wide variety of modern contemporary inspired flavors of tapas to complement the beer. With a seating capacity of 500, the venue is perfect for both small and large groups.",
-      "One of the highlights of Tap Room KL is the Pizza Duo, which serves great Neapolitan pizzas with a modern twist, straight out of our custom-built Stefano Ferrara oven. These pizzas are made with only the freshest and highest-quality ingredients, and are cooked to perfection in the wood-fired oven.",
-      "In addition to the delicious food and craft beer, Tap Room KL also features a live stage where we showcase some of the best home-grown artists and musicians. This provides a unique and interactive dining experience, as diners can groove along to the live performances while enjoying their food and drinks.",
-      "Overall, Tap Room KL is a one-of-a-kind microbrewery experience centre that offers a unique combination of delicious food, craft beer, and live entertainment. It’s a perfect destination for a night out with friends, a casual date, or a special occasion. With a wide range of options available, there’s something for everyone at Tap Room KL."
+      "Two unique destinations. Endless reasons to come together. Whether surrounded by lush greenery with soothing waterfall at Bamboo Hills or overlooking Kuala Lumpur's breathtaking skyline at Conlay, Tap Room brings people together over comforting food, award winning craft beers and memorable experiences."
     ],
     "awards": [],
     "socials": [
@@ -720,6 +726,24 @@
             "href": "tel:+60129428525"
           }
         ]
+      },
+      {
+        "name": "Tap Room Conlay",
+        "address": "Level 50, 11, Jln Conlay, Kuala Lumpur, 50450 Kuala Lumpur, Wilayah Persekutuan Kuala Lumpur",
+        "links": [
+          {
+            "label": "Google Map",
+            "href": "https://www.google.com/maps/search/?api=1&query=Tap+Room+Conlay+Level+50+11+Jalan+Conlay+Kuala+Lumpur"
+          },
+          {
+            "label": "Waze",
+            "href": "https://www.waze.com/ul?q=Tap+Room+Conlay+11+Jalan+Conlay+Kuala+Lumpur"
+          },
+          {
+            "label": "012-711 1384",
+            "href": "tel:+60127111384"
+          }
+        ]
       }
     ],
     "hero": "/images/brands/tap-room/profile-hero.webp",
@@ -750,7 +774,7 @@
     "name": "Tap Room",
     "category": "Craft beer & dining",
     "region": "Kuala Lumpur, Malaysia",
-    "story_heading": "Malaysia’s Premier Craft Beer Microbrewery Experience Centre",
+    "story_heading": "From the Hills to the Sky.",
     "logo": "/images/brands/tap-room/Taproom_logo.webp",
     "hero_position": "center"
   },
