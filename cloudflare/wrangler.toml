@@ -1,0 +1,18 @@
+name = "rcx-enquiries"
+account_id = "5a3bcdb946a90a436fe8d5343b398348"
+main = "enquiry.mjs"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[vars]
+ALLOWED_ORIGINS = "https://www.rcxgroup.com,https://rcxgroup.com,https://rcx-website.vercel.app"
+RESUME_BUCKET_NAME = "rcx-resumes"
+
+[[r2_buckets]]
+binding = "RESUMES"
+bucket_name = "rcx-resumes"
+
+[[ratelimits]]
+name = "SUBMISSION_LIMIT"
+namespace_id = "492601"
+simple = { limit = 8, period = 60 }

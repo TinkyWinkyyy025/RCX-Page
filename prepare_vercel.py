@@ -6,11 +6,18 @@ import subprocess
 import sys
 from pathlib import Path
 
+from src.components.forms import enquiry_action
+
 
 ROOT = Path(__file__).resolve().parent
 OUTPUT = ROOT / ".vercel" / "output"
 STATIC = OUTPUT / "static"
 SITE = ROOT / "dist"
+
+try:
+    enquiry_action(production=True)
+except ValueError as error:
+    sys.exit(str(error))
 
 subprocess.run([sys.executable, str(ROOT / "build_site.py")], check=True)
 

@@ -190,7 +190,7 @@ def document(title: str, content: str, active: str, head: str = "", route: str =
             f'<title>{html.escape(title)}</title><link rel="icon" type="image/png" href="/favicon.png?v=2"><link rel="preload" href="/fonts/Gotham%20Medium%20Regular.woff2" as="font" type="font/woff2" crossorigin><noscript><style>.portfolio-toggle{{display:none!important}}</style></noscript>{head}'
             f'<link rel="stylesheet" href="/site.css"><link rel="stylesheet" href="/footer.css">{form_styles}<link rel="stylesheet" href="/motion.css"></head><body>'
             f'{header(active, route)}<main id="main" class="site-main">{content}</main>'
-            f'{footer_html}<script src="/site.js" defer></script><script src="/motion.js" defer></script></body></html>')
+            f'{footer_html}<script src="/site.js?v=enquiry-gmail" defer></script><script src="/motion.js" defer></script></body></html>')
 
 
 def write_route(route: str, content: str):

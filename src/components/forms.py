@@ -1,10 +1,24 @@
 """Shared enquiry form for Contact Us and Join Us."""
 from html import escape
+from os import environ
+from urllib.parse import urlsplit
 
-ACTION = "https://api.web3forms.com/submit"
-ACCESS_KEY = "03b0ef70-f50e-48a9-8009-c7212bf0b2dd"
 OPTIONS = ("General Enquiry", "Brand or Business Partnership", "Job Enquiry", "Community Hiring Programme", "Media or Press Enquiry")
 SUCCESS = "Thank you for reaching out. We have received your enquiry. The relevant RCX team will get back to you soon."
+
+
+def enquiry_action(production=False):
+    endpoint = environ.get("RCX_ENQUIRY_ENDPOINT", "").strip()
+    if not endpoint and not production:
+        return "/api/enquiry"
+    url = urlsplit(endpoint)
+    local = url.scheme == "http" and url.hostname in ("localhost", "127.0.0.1")
+    if (
+        not url.hostname or url.path != "/api/enquiry" or url.username or url.password
+        or url.query or url.fragment or not (url.scheme == "https" or (local and not production))
+    ):
+        raise ValueError("Set RCX_ENQUIRY_ENDPOINT to the deployed Worker HTTPS URL ending in /api/enquiry.")
+    return endpoint
 
 
 def enquiry_section(prefix, default=""):
@@ -42,8 +56,7 @@ def enquiry_section(prefix, default=""):
             '<div class="rcx-enquiry__contacts"><div><span>Telephone</span><a href="tel:+60358820108">+603 5882 0108</a></div>'
             '<div><span>Email</span><a href="mailto:info@rcxgroup.com">info@rcxgroup.com</a></div></div></div>'
             '<div class="rcx-form-panel"><p class="rcx-form-panel__required">Fields marked * are required.</p>'
-            f'<form class="rcx-form" action="{ACTION}" method="POST" enctype="multipart/form-data" aria-labelledby="{prefix}-heading" data-success="{SUCCESS}">'
-            f'<input type="hidden" name="access_key" value="{ACCESS_KEY}"><input type="hidden" name="subject" value="RCX website enquiry">'
+            f'<form class="rcx-form" action="{escape(enquiry_action(), quote=True)}" method="POST" enctype="multipart/form-data" aria-labelledby="{prefix}-heading" data-success="{SUCCESS}">'
             '<input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" hidden>'
             f'<div class="rcx-form__grid">{fields}</div><button class="rcx-form__submit" type="submit"><span>Send Enquiry</span>'
             '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></button>'

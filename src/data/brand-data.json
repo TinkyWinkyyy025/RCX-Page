@@ -180,9 +180,7 @@
       "/images/brands/dancing-fish/gallery-3.webp",
       "/images/brands/dancing-fish/gallery-4.webp",
       "/images/brands/dancing-fish/gallery-5.webp",
-      "/images/brands/dancing-fish/gallery-6.webp",
-      "/images/brands/dancing-fish/gallery-7.webp",
-      "/images/brands/dancing-fish/gallery-8.webp"
+      "/images/brands/dancing-fish/gallery-6.webp"
     ],
     "name": "Dancing Fish",
     "category": "Contemporary Malay-Indo cuisine",
@@ -384,19 +382,13 @@
     ],
     "hero": "/images/brands/picaro/profile-hero.webp",
     "gallery": [
-      "/images/brands/picaro/AB8I0302.webp",
-      "/images/brands/picaro/AB8I0424.webp",
-      "/images/brands/picaro/AB8I0428.webp",
-      "/images/brands/picaro/AB8I2360.webp",
-      "/images/brands/picaro/AB8I5197.webp",
-      "/images/brands/picaro/AB8I8360.webp",
-      "/images/brands/picaro/CZ4A2032.webp",
-      "/images/brands/picaro/CZ4A2828.webp",
-      "/images/brands/picaro/PCR_Crab Paella.webp",
       "/images/brands/picaro/1.webp",
       "/images/brands/picaro/2.webp",
       "/images/brands/picaro/3.webp",
-      "/images/brands/picaro/AB8I2997 e.webp"
+      "/images/brands/picaro/AB8I0302.webp",
+      "/images/brands/picaro/AB8I0424.webp",
+      "/images/brands/picaro/AB8I2997 e.webp",
+      "/images/brands/picaro/CZ4A2032.webp"
     ],
     "name": "PICARO",
     "category": "Spanish tapas & bar",
@@ -943,11 +935,6 @@
     ],
     "hero": "/images/brands/tap-tap/profile-hero.webp",
     "gallery": [
-      "/images/brands/tap-tap/gallery-1.webp",
-      "/images/brands/tap-tap/gallery-2.webp",
-      "/images/brands/tap-tap/gallery-3.webp",
-      "/images/brands/tap-tap/gallery-4.webp",
-      "/images/brands/tap-tap/gallery-5.webp",
       "/images/brands/tap-tap/gallery-6.webp",
       "/images/brands/tap-tap/gallery-7.webp",
       "/images/brands/tap-tap/gallery-8.webp"

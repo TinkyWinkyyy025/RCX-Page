@@ -1,2 +1,61 @@
-const {webkit}=require('playwright'),assert=require('node:assert/strict'),fs=require('node:fs');
-(async()=>{const b=await webkit.launch(),p=await b.newPage({viewport:{width:375,height:812},reducedMotion:'reduce'});let attempts=0;await p.route('**/*',r=>new URL(r.request().url()).origin==='https://rcx-website.vercel.app'?r.continue():r.abort());await p.route('https://api.web3forms.com/**',async r=>{attempts++;assert.equal(r.request().method(),'POST');await r.fulfill({status:attempts===1?500:200,json:{success:attempts>1}})});await p.goto('https://rcx-website.vercel.app/join-us/');for(const[id,value]of Object.entries({first_name:'QA',last_name:'Automation',email:'qa@example.com',phone:'0123456789',city:'Kuala Lumpur',country:'Malaysia',position:'Marketing Executive',linkedin:'https://example.com/profile',resume_link:'https://example.com/cv.pdf',message:'Mocked browser test only.'}))await p.locator('#careers-'+id).fill(value);await p.locator('#careers-education').selectOption('Degree');await p.locator('.rcx-form__submit').click();await p.waitForFunction(()=>document.querySelector('.rcx-form__status').dataset.state==='error');assert.equal(await p.locator('#careers-first_name').inputValue(),'QA');assert.equal(await p.locator('#careers-education').inputValue(),'Degree');await p.locator('.rcx-form__submit').click();await p.waitForFunction(()=>document.querySelector('.rcx-form__status').dataset.state==='success');assert.equal(await p.locator('#careers-first_name').inputValue(),'');assert.equal(attempts,2);const result={engine:'webkit',mockedRequests:attempts,errorFeedback:true,inputPreserved:true,retry:true,success:true,reset:true,liveMessagesSent:0};fs.writeFileSync('output/playwright/careers-submission-qa.json',JSON.stringify(result,null,2));console.log(JSON.stringify(result));await b.close()})().catch(e=>{console.error(e);process.exit(1)});
+const assert = require('node:assert/strict');
+const playwright = require('playwright');
+
+const base = process.env.RCX_QA_URL || 'http://127.0.0.1:8123';
+const engine = process.env.RCX_QA_ENGINE || 'chromium';
+
+async function checkCareersSubmission() {
+  const origin = new URL(base).origin;
+  const browser = await playwright[engine].launch(engine === 'chromium' ? { channel: 'chrome' } : {});
+  try {
+    const page = await browser.newPage({ viewport: { width: 375, height: 812 }, reducedMotion: 'reduce' });
+    await page.route('**/*', (route) => new URL(route.request().url()).origin === origin ? route.continue() : route.abort());
+    await page.goto(new URL('/join-us/', base).href);
+    const form = page.locator('.rcx-form');
+    const action = await form.evaluate((element) => element.action);
+    const submissions = [];
+    await page.route(action, async (route) => {
+      assert.equal(route.request().method(), 'POST');
+      const payload = await new Response(route.request().postDataBuffer(), {
+        headers: { 'Content-Type': route.request().headers()['content-type'] },
+      }).formData();
+      assert.equal(payload.get('enquiry_type'), 'Job Enquiry');
+      assert.equal(payload.get('attachment').name, 'test-resume.pdf');
+      submissions.push(payload.get('submission_id'));
+      const success = submissions.length > 1;
+      await route.fulfill({
+        status: success ? 200 : 502,
+        json: { success },
+        headers: { 'Access-Control-Allow-Origin': origin },
+      });
+    });
+
+    const fields = { name: 'RCX QA', email: 'qa@example.com', phone: '0123456789', message: 'Mocked submission.' };
+    for (const [name, value] of Object.entries(fields)) await form.locator(`[name="${name}"]`).fill(value);
+    await form.locator('[name="attachment"]').setInputFiles({
+      name: 'test-resume.pdf',
+      mimeType: 'application/pdf',
+      buffer: Buffer.from('%PDF-1.4\nMock résumé'),
+    });
+
+    const button = form.getByRole('button', { name: 'Send Enquiry' });
+    await button.click();
+    await form.locator('[data-state="error"]').waitFor();
+    assert.equal(await form.locator('[name="name"]').inputValue(), fields.name);
+    await button.click();
+    await form.locator('[data-state="success"]').waitFor();
+    assert.equal(await form.locator('[name="name"]').inputValue(), '');
+    assert.equal(await form.locator('[name="enquiry_type"]').inputValue(), 'Job Enquiry');
+    assert.equal(submissions.length, 2);
+    assert.ok(submissions[0]);
+    assert.equal(submissions[0], submissions[1]);
+    console.log(`${engine}: career form upload and retry passed with mocked email delivery`);
+  } finally {
+    await browser.close();
+  }
+}
+
+checkCareersSubmission().catch((error) => {
+  console.error(error);
+  process.exitCode = 1;
+});

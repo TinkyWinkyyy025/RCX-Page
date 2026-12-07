@@ -67,7 +67,10 @@ document.querySelectorAll('.rcx-form').forEach((form) => {
   const enquiry = form.querySelector('[name="enquiry_type"]');
   const attachment = form.querySelector('[name="attachment"]');
   const attachmentField = form.querySelector('[data-attachment-field]');
+  let submissionId;
   form.noValidate = true;
+  form.addEventListener('input', () => { submissionId = undefined; });
+  form.addEventListener('change', () => { submissionId = undefined; });
 
   function updateEnquiry() {
     const isJob = enquiry.value === 'Job Enquiry';
@@ -124,14 +127,16 @@ document.querySelectorAll('.rcx-form').forEach((form) => {
       return;
     }
 
-    form.elements.subject.value = `RCX website: ${enquiry.value}`;
     const payload = new FormData(form);
+    submissionId ??= crypto.randomUUID();
+    payload.set('submission_id', submissionId);
+    const hasResume = !attachment.disabled && attachment.files.length > 0;
     const controller = new AbortController();
-    const timeout = setTimeout(() => controller.abort(), 20000);
+    const timeout = setTimeout(() => controller.abort(), hasResume ? 60000 : 20000);
     form.setAttribute('aria-busy', 'true');
     button.disabled = true;
     buttonLabel.textContent = 'Sending…';
-    showStatus('Sending your details. Please wait.', 'pending');
+    showStatus(hasResume ? 'Sending your enquiry and résumé. Please keep this page open.' : 'Sending your details. Please wait.', 'pending');
 
     try {
       const response = await fetch(form.action, {
@@ -143,6 +148,7 @@ document.querySelectorAll('.rcx-form').forEach((form) => {
       const result = await response.json();
       if (!response.ok || !result.success) throw new Error('Submission failed');
       form.reset();
+      submissionId = undefined;
       updateEnquiry();
       fields.forEach((field) => {
         field.removeAttribute('aria-invalid');
